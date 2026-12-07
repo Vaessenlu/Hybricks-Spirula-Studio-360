@@ -2,6 +2,8 @@
 
 So haben wir im Hybricks-Labor am 24. November 2026 aus einer 360°-Aufnahme einen begehbaren Gaussian Splat erstellt.
 
+**Zum Einstieg** · [Bebilderte Klickanleitung](docs/klickanleitung.md)
+
 - **Kamera** · [DJI Osmo 360](https://www.dji.com/360). Das originale `.OSV` enthielt zwei synchronisierte Fischaugen-Spuren mit je 3840 × 3840 Pixeln, 25 fps und 10-Bit-HEVC. Der Weißabgleich blieb fest.
 - **Software** · [Spirula Studio v2026.10.30](https://github.com/harry7557558/spirula-studio/releases/tag/v2026.10.30), der in unserem Lauf verwendete Open-Source-Release. Wir nutzten die CLI mit Vulkan unter Windows. Für die Masken-Skripte kam Python 3.12 mit `numpy`, `Pillow`, `opencv-python` und `pycolmap` hinzu.
 
