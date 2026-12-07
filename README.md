@@ -2,10 +2,33 @@
 
 So haben wir im Hybricks-Labor am 24. November 2026 aus einer 360°-Aufnahme einen begehbaren Gaussian Splat erstellt.
 
-**Zum Einstieg** · [Bebilderte Klickanleitung](docs/klickanleitung.md)
+**Zum Einstieg** · [Aufnahmeanleitung](#mit-der-dji-osmo-360-filmen) · [Bebilderte Klickanleitung](docs/klickanleitung.md)
 
 - **Kamera** · [DJI Osmo 360](https://www.dji.com/360). Das originale `.OSV` enthielt zwei synchronisierte Fischaugen-Spuren mit je 3840 × 3840 Pixeln, 25 fps und 10-Bit-HEVC. Der Weißabgleich blieb fest.
 - **Software** · [Spirula Studio v2026.10.30](https://github.com/harry7557558/spirula-studio/releases/tag/v2026.10.30), der in unserem Lauf verwendete Open-Source-Release. Wir nutzten die CLI mit Vulkan unter Windows. Für die Masken-Skripte kam Python 3.12 mit `numpy`, `Pillow`, `opencv-python` und `pycolmap` hinzu.
+
+## Mit der DJI Osmo 360 filmen
+
+So filmst du einen Raum, damit Spirula Studio daraus ein begehbares 3D-Modell berechnen kann. Der Laufweg führt die Kamera an mehreren Positionen an denselben Flächen vorbei. Aus diesen Blickwinkeln kann die Software Tiefe und Abstände im Raum bestimmen.
+
+### Kamera einstellen
+
+- Reinige beide Linsen. Schalte im Raum gleichmäßiges Licht ein und lass Möbel und Geräte während der Aufnahme an ihrem Platz.
+- Tippe unten links auf das Modussymbol und wähle **360° → Panoramavideo**. Wische in der Vorschau vom unteren Rand nach oben und stelle **8K bei 25 Bildern pro Sekunde** ein.
+- Aktiviere rechts in den Bildeinstellungen **PRO** und stelle einen festen Weißabgleich passend zum Raumlicht ein. So bleiben die Farben beim Rundgang gleich. [DJI-Handbuch mit Menübildern](https://dl.djicdn.com/downloads/Osmo_360/20250724/Osmo_360_User_Manual_v1.0_de.pdf#page=15)
+
+### Den Raum ablaufen
+
+Halte die Kamera auf einem geraden Stab etwas vor dir, etwa auf Brust- bis Augenhöhe. Geh langsam mit kleinen, gleichmäßigen Schritten. Lass zu Wänden und Geräten nach Möglichkeit etwa einen Meter Abstand.
+
+1. **Runde am Rand.** Starte am Eingang und filme einmal entlang der begehbaren Raumseiten.
+2. **Versetzt durch den Raum.** Geh auf einer zweiten Bahn an Tischen und Geräten vorbei. Nimm wichtige Ecken und verdeckte Seiten bei Bedarf aus einer anderen Höhe auf. Beende die Aufnahme in einem Bereich, den du schon gefilmt hast.
+
+![Beispiel für einen Laufweg im Labor. Die blaue Runde führt vom Eingang am Rand entlang. Die orangefarbene Bahn führt versetzt um den Labortisch.](docs/bilder/00-aufnahmeroute.png)
+
+### Aufnahme prüfen und kopieren
+
+Spiele die Aufnahme kurz auf der Kamera ab. Achte auf scharfe Bilder und darauf, dass wichtige Ecken und Geräte sichtbar sind. Verbinde die eingeschaltete Kamera per USB-Datenkabel und wähle **Dateiübertragung: USB**. Kopiere die originale `.OSV` aus **DCIM → DJI 001** in einen Ordner auf deinem Rechner. [DJI-Anleitung zur Dateiübertragung](https://support.dji.com/help/content?customId=de-de03400006849&documentType=artical&lang=de&paperDocType=paper&re=DE&spaceId=34)
 
 ## Einstellungen und Modelle
 
